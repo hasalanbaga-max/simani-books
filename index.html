@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>הילד ותום 5 — חנות הספרים הרשמית</title>
+  <meta name="description" content="עמוד ספר מעוצב להצגת הספר הילד ותום 5 מאת אלישע סימאני." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">B</span>
+      <div>
+        <div class="brand-name">BookNest</div>
+        <div class="brand-subtitle">ספרים שנשארים בראש</div>
+      </div>
+    </div>
+    <nav class="topnav">
+      <a href="#details">פרטי הספר</a>
+      <a href="#reviews">ביקורות</a>
+      <a href="#faq">שאלות נפוצות</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="hero card">
+      <div class="hero-media">
+        <img src="cover.png" alt="כריכת הספר הילד ותום 5" class="cover" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"900\" height=\"1200\"><rect width=\"100%\" height=\"100%\" fill=\"%23e7eef8\"/><text x=\"50%\" y=\"48%\" dominant-baseline=\"middle\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"48\" fill=\"%23555\">cover.png</text><text x=\"50%\" y=\"56%\" dominant-baseline=\"middle\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"24\" fill=\"%23777\">Place your cover image here</text></svg>'" />
+        <div class="badge">חדש</div>
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow">רב־מכר נבחר של BookNest</p>
+        <h1>הילד ותום 5</h1>
+        <p class="author">מאת <strong>אלישע סימאני</strong></p>
+        <p class="lead">סיפור המשך נוגע ללב, מלא הרפתקאות, חברות, וגם רגעים קטנים שמסבירים למה לפעמים ספר אחד נשאר איתך הרבה אחרי שסיימת אותו.</p>
+
+        <div class="meta-grid">
+          <div><span>דירוג</span><strong>4.9/5</strong></div>
+          <div><span>ביקורות</span><strong>327</strong></div>
+          <div><span>עמודים</span><strong>248</strong></div>
+          <div><span>שפה</span><strong>עברית</strong></div>
+        </div>
+
+        <div class="price-box">
+          <div>
+            <span class="old-price">₪89</span>
+            <div class="price">₪59</div>
+          </div>
+          <div class="stock">נותרו 4 עותקים במלאי</div>
+        </div>
+
+        <div class="cta-row">
+          <a class="button primary" href="checkout.html">קנה עכשיו</a>
+          <button class="button secondary" id="previewBtn" type="button">תקציר קצר</button>
+        </div>
+
+        <div class="notice">
+          משלוח חינם בהזמנה מעל ₪49 · החזרות תוך 14 יום
+        </div>
+      </div>
+    </section>
+
+    <section class="card details" id="details">
+      <h2>על הספר</h2>
+      <p>
+        “הילד ותום 5” ממשיך את המסע של גיבור צעיר שמגלה איך חברות אמיתית נבחנת דווקא כשדברים משתבשים.
+        בין מסע מסתורי, החלטות לא פשוטות והבטחה ישנה שצריך לקיים, הספר שומר על קצב מהיר ורגש חם.
+      </p>
+      <p>
+        זהו ספר שמתאים למי שאוהב עלילה נקייה, דמויות שקל להיקשר אליהן, וסוף שגורם לעצור רגע ולחייך.
+      </p>
+    </section>
+
+    <section class="card quote-band">
+      <div>
+        <h2>מה קורה כאן?</h2>
+        <p>הילד מגלה שסוד קטן על תום 5 מוביל למסע גדול יותר ממה שחשב.</p>
+      </div>
+      <div class="mini-stat">
+        <span>87%</span>
+        <small>מהקוראים סיימו ביום אחד</small>
+      </div>
+    </section>
+
+    <section class="card reviews" id="reviews">
+      <h2>ביקורות קוראים</h2>
+      <div class="review-grid">
+        <article class="review">
+          <div class="stars">★★★★★</div>
+          <p>“ספר ממש נעים לקריאה. העלילה זורמת והסוף תפס אותי לא מוכן.”</p>
+          <span>— נועה, רמת גן</span>
+        </article>
+        <article class="review">
+          <div class="stars">★★★★★</div>
+          <p>“מרגיש כמו המשך שמכבד את מי שאהב את הקודמים. ממש עשוי טוב.”</p>
+          <span>— דניאל, ירושלים</span>
+        </article>
+        <article class="review">
+          <div class="stars">★★★★☆</div>
+          <p>“קניתי כמתנה וקיבלתי תגובה מעולה. עטיפה יפה, טקסט מעניין, ומאוד אנושי.”</p>
+          <span>— תמר, חיפה</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="card faq" id="faq">
+      <h2>שאלות נפוצות</h2>
+      <div class="faq-item">
+        <h3>זה זמין במלאי?</h3>
+        <p>כן, נכון לעכשיו נשארו עותקים בודדים בלבד.</p>
+      </div>
+      <div class="faq-item">
+        <h3>יש משלוח מהיר?</h3>
+        <p>כן, משלוח מהיר עד הבית בהתאם לכתובת ולזמינות.</p>
+      </div>
+      <div class="faq-item">
+        <h3>מה קורה אחרי הרכישה?</h3>
+        <p>עוברים למסך סיום קצר ואז נפתחת ההפתעה.</p>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="close" id="closeModal" aria-label="סגור">×</button>
+      <h3>תקציר קצר</h3>
+      <p>הילד ותום יוצאים לדרך נוספת שבה כל רמז משנה את התמונה, וכל החלטה מקרבת אותם לאמת שהסתתרה ממש מתחת לפני השטח.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
